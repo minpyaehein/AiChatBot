@@ -5,7 +5,6 @@ Cybersecurity and AI Chatbot — an assistant for security questions, hunting, a
 ## Table of contents
 - [Features](#features)
 - [Tech stack](#tech-stack)
-- [Quick demo](#quick-demo)
 - [Requirements](#requirements)
 - [Installation](#installation)
 - [Configuration](#configuration)
@@ -30,12 +29,6 @@ Cybersecurity and AI Chatbot — an assistant for security questions, hunting, a
 - LLM integration: pluggable (OpenAI or other LLM providers)
 - Frontend: HTML, CSS, JavaScript
 - Optional: Docker for containerized deployment
-
-## Quick demo
-(Replace with screenshots or a short GIF)
-- Start the backend
-- Open the web UI at http://localhost:8000
-- Ask SecuritasBotMM cybersecurity questions like "How to triage a suspicious endpoint?" or "Explain CVE-2023-XXXX and mitigation steps."
 
 ## Requirements
 - Python 3.9+
