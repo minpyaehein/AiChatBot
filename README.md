@@ -10,10 +10,8 @@ Cybersecurity and AI Chatbot — an assistant for security questions, hunting, a
 - [Configuration](#configuration)
 - [Usage](#usage)
 - [Development](#development)
-- [Testing](#testing)
 - [Security & Privacy](#security--privacy)
 - [Contributing](#contributing)
-- [License](#license)
 - [Contact](#contact)
 
 ## Features
@@ -28,12 +26,10 @@ Cybersecurity and AI Chatbot — an assistant for security questions, hunting, a
 - Backend: Python (Flask/FastAPI compatible structure)
 - LLM integration: pluggable (OpenAI or other LLM providers)
 - Frontend: HTML, CSS, JavaScript
-- Optional: Docker for containerized deployment
 
 ## Requirements
 - Python 3.9+
 - pip
-- (Optional) Docker & Docker Compose
 - An LLM API key or access to a local model (if using hosted models, e.g., OpenAI)
 
 ## Installation (local)
@@ -94,19 +90,6 @@ curl -X POST "http://localhost:8000/api/chat" -H "Content-Type: application/json
 - Use linters: flake8, black
 - Run dev server: uvicorn backend.app:app --reload
 
-## Testing
-- Unit tests: pytest
-- Run tests:
-  pip install -r requirements-dev.txt
-  pytest
-
-## Docker
-Add a Dockerfile for the backend and an optional docker-compose.yml:
-- Build:
-  docker build -t securitasbotmm .
-- Run:
-  docker run -e OPENAI_API_KEY=$OPENAI_API_KEY -p 8000:8000 securitasbotmm
-
 ## Security & Privacy
 - Never commit API keys or sensitive data to the repository.
 - Consider rate-limiting and input sanitization to avoid prompt injection.
@@ -121,9 +104,6 @@ Contributions welcome:
 4. Open a pull request describing your change
 
 Please follow the code style and include tests for new features.
-
-## License
-Specify your license here (e.g., MIT). If you haven't chosen one, consider adding a LICENSE file.
 
 ## Acknowledgements
 - Thanks to the open-source LLM community and security researchers.
